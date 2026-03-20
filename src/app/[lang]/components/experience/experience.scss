@@ -1,33 +1,82 @@
-.experience {
-    display: flex;
-    flex-direction: column;
-    grid-area: experience;
+.experience-section {
+  padding: 100px 0;
+  border-top: 1px solid var(--border-color);
+
+  .section-header {
+    margin-bottom: 48px;
 
     h2 {
-        font-size: 24px;
-        font-weight: 400;
-        color: var(--primary-color);
-        margin-bottom: 20px;
+      font-size: 32px;
+      font-weight: 600;
+      letter-spacing: -0.5px;
+    }
+  }
+
+  .experience-list {
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+  }
+
+  .experience-item {
+    background: var(--secondary-bg-color);
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+    padding: 24px;
+    transition: border-color 0.2s ease;
+
+    &:hover {
+      border-color: var(--accent-color);
     }
 
-    span {
-        font-size: 24px;
-        color: var(--primary-color);
+    .experience-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      margin-bottom: 16px;
+      flex-wrap: wrap;
+      gap: 12px;
+
+      h3 {
+        font-size: 20px;
+        font-weight: 600;
+        margin-bottom: 4px;
+      }
+
+      .company {
+        font-size: 14px;
+        color: var(--accent-color);
+      }
+
+      .period {
+        font-size: 14px;
+        color: var(--secondary-color);
+        background: var(--primary-bg-color);
+        padding: 4px 12px;
+        border-radius: 20px;
+      }
     }
 
-    .progress-container {
-        display: flex;
-        flex-direction: column;
-        gap: 21;
-        margin-top: 32px;
-
-        > div {
-            display: flex;
-            gap: 8px;
-        }
-
-        img {
-            filter: grayscale(100%);
-        }
+    .description {
+      font-size: 15px;
+      color: var(--secondary-color);
+      line-height: 1.7;
+      margin-bottom: 16px;
     }
+
+    .technologies {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+
+      .tech-tag {
+        font-size: 12px;
+        color: var(--secondary-color);
+        background: var(--primary-bg-color);
+        padding: 4px 10px;
+        border-radius: 4px;
+        border: 1px solid var(--border-color);
+      }
+    }
+  }
 }
